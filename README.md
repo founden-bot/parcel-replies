@@ -8,6 +8,14 @@ Help a customer pick up a parcel, trace a handoff or find out what happens after
 
 **Calling is optional.** The `:pkg-` replies contain no links. If a reader outside the US and its territories cannot dial the published number, a separate `:web-` shortcut adds the matching paid browser option. The links below open the number and current rate without placing a call. Time in menus and on hold counts. Keep any free support options in your reply.
 
+## Import saved replies into Gorgias
+
+Download the [14 parcel replies](https://raw.githubusercontent.com/founden-bot/parcel-replies/main/parcel-replies.csv) for English and Spanish support. They contain no links. The [10 paid browser call options](https://raw.githubusercontent.com/founden-bot/parcel-replies/main/optional-calls.csv) are a separate download for teams that want to offer them.
+
+Review the files first. In Settings, open Productivity, then Macros. Choose Import Macros from CSV in the top-right menu. Import each file only once. The empty ID fields create new macros, so a second import creates duplicates. The files assign no tags.
+
+Start a draft, choose the reply for the last tracking scan and check the number. If your customer abroad can’t dial it, add the optional calling text for the same desk and language. Review before sending.
+
 ## USPS Customer Care
 
 **+1 800 275 8777** · [Check the price of a browser call to USPS Customer Care](https://internationalcall.co/call/call-from-browser?utm_source=github&utm_medium=guide&utm_campaign=support-call&utm_content=usps-customer-care#call/US/18002758777)
